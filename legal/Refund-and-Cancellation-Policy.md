@@ -13,7 +13,7 @@
 
 **ALL PURCHASES OF THE CONTINUUM LICENCE ARE FINAL AND NON-REFUNDABLE.**
 
-Because VIGAM Labs provides a **30-day free trial**, which lets anyone download, install, and use Continuum on their own computer at no cost before buying, licence sales are made on a non-returnable basis. After the trial ends, a Continuum Licence is required to keep using the Software.
+Because VIGAM Labs provides a **30-day free trial**, which lets anyone download, install, and use Continuum on their own computer at no cost before buying, licence sales are made on a non-returnable basis. The trial lasts thirty (30) active days, counting only the days you open Continuum. After that, Continuum becomes read-only (you can still open, read, export, and back up your work), and a Continuum Licence is required to keep editing.
 
 By ordering a Continuum Licence through our Merchant of Record (**Dodo Payments Inc.**), you acknowledge and agree that:
 1. You have had the opportunity to evaluate Continuum during the 30-day free trial on your own computer;

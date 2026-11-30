@@ -38,8 +38,8 @@ All pricing is published on our official website. There are no subscriptions or 
 
 | Edition | Price | Licence Type | Activations | Scope of Use |
 |---|---|---|---|---|
-| **30-Day Free Trial** | **$0.00** | Time-limited trial | 1 per person and device | Full use of Continuum for 30 days from first launch. A Continuum Licence is required to continue after the trial ends. |
-| **Continuum Licence** | **$49.99 USD** *(one-time)* | Perpetual, version 1.x | **1 Device** | Continued use after the trial. Includes the optional AI writing assistant and local AI models. All Continuum 1.x updates included. |
+| **30-Day Free Trial** | **$0.00** | Time-limited trial | 1 per person and device | Every feature for 30 active days (only days you open the app count). Afterwards Continuum is read-only: reading, export, and backups stay free; editing needs a Continuum Licence. |
+| **Continuum Licence** | **$49.99 USD** *(one-time)* | Perpetual, version 1.x | **1 Device** | Editing after the trial. Includes the optional AI writing assistant and local AI models. All Continuum 1.x updates included. |
 
 *Version scope: the Continuum Licence covers every Continuum 1.x release. It does not include Continuum 2.0 or later major versions, which may be offered separately. Your 1.x licence never expires.*
 

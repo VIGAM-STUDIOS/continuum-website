@@ -36,11 +36,11 @@ When placing an order for the Software:
 ### 3.1 Licence Tiers
 Subject to the terms and conditions of this Agreement, VIGAM Labs grants you a personal, non-exclusive, non-transferable, non-sublicensable, revocable licence to install and execute the Software under one of the following tiers:
 
-* **30-Day Free Trial:** A free, time-limited licence to use the Software for thirty (30) calendar days from first launch on your device, so you can evaluate it fully before purchase. When the trial period ends, you must purchase a Continuum Licence to continue using the Software. The trial is limited to one per person and device; resetting, extending, or circumventing the trial period is prohibited.
+* **30-Day Free Trial:** A free licence to use every feature of the Software for thirty (30) active days, so you can evaluate it fully before purchase. An active day is a calendar day (UTC) on which you open the Software without a licence; days on which you do not use it are not counted. After thirty (30) active days the Software becomes read-only, and you must purchase a Continuum Licence to continue editing. The trial is limited to one per person and device; resetting, extending, or circumventing the trial period is prohibited.
 * **Continuum Licence (Perpetual, Version 1.x):** Upon payment in full of the one-time licence fee through our Merchant of Record, VIGAM Labs grants you a perpetual licence to use Continuum version 1.x, including the optional AI writing assistant and local AI models, for personal and commercial writing.
 
-### 3.2 Your Files After the Trial
-Your manuscripts, notes, and project files are stored on your own computer and remain yours whether or not you purchase a licence. The end of the trial does not delete them.
+### 3.2 Read-Only Access After the Trial
+When the trial ends, you can still open, read, export, and back up your manuscripts at no cost and without time limit; only editing requires a Continuum Licence. Your manuscripts, notes, and project files are stored on your own computer and remain yours whether or not you purchase a licence. The end of the trial does not delete them.
 
 ### 3.3 Version Scope: Continuum 1.x Only
 **The Continuum Licence covers Continuum version 1 only, meaning every release numbered 1.x (for example 1.0, 1.4, or 1.12).**
