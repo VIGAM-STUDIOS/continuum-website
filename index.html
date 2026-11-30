@@ -829,6 +829,140 @@
       color: var(--subtle);
       flex-wrap: wrap;
     }
+    /* ------------------------------------------------------------
+       PRICING
+       ------------------------------------------------------------ */
+    .pricing {
+      padding: 96px 0 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 860px;
+      margin: 40px auto 0;
+    }
+
+    @media (max-width: 760px) {
+      .price-grid { grid-template-columns: 1fr; }
+    }
+
+    .price-card {
+      display: flex;
+      flex-direction: column;
+      padding: 30px 28px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--surface);
+    }
+
+    .price-card.is-featured {
+      border-color: var(--ink);
+      box-shadow: 0 18px 46px rgba(24, 24, 27, 0.07);
+    }
+
+    .price-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+
+    .price-amount {
+      font-family: var(--font-display);
+      font-size: 2.6rem;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+
+    .price-amount small {
+      font-family: var(--font-ui);
+      font-size: 14px;
+      color: var(--subtle);
+      letter-spacing: 0;
+    }
+
+    .price-term {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+
+    .price-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 26px;
+      font-size: 14.5px;
+      flex: 1;
+    }
+
+    .price-list li {
+      padding: 7px 0 7px 22px;
+      position: relative;
+      border-top: 1px solid var(--border);
+    }
+
+    .price-list li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 15px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--amber);
+    }
+
+    .price-list li.is-off { color: var(--subtle); }
+    .price-list li.is-off::before { background: var(--border); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .btn-secondary:hover { border-color: var(--ink); }
+
+    .price-scope {
+      max-width: 860px;
+      margin: 20px auto 0;
+      padding: 14px 18px;
+      border-radius: 12px;
+      background: var(--amber-soft);
+      font-size: 14px;
+      color: var(--ink);
+      text-align: center;
+    }
+
+    .price-fine {
+      max-width: 860px;
+      margin: 14px auto 0;
+      font-size: 13px;
+      color: var(--subtle);
+      text-align: center;
+    }
+
+    .price-fine a, .footer-links a { color: var(--subtle); }
+    .price-fine a:hover, .footer-links a:hover { color: var(--ink); }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a { text-decoration: none; }
   </style>
 </head>
 <body>
@@ -843,6 +977,7 @@
         <a href="#workspace">Workspace</a>
         <a href="#features">Story Memory</a>
         <a href="#optional-ai">Optional AI</a>
+        <a href="#pricing">Pricing</a>
         <a href="#download" class="nav-cta">Download</a>
       </nav>
     </header>
@@ -1137,6 +1272,46 @@
       </div>
     </section>
 
+    <!-- PRICING -->
+    <section id="pricing" class="pricing reveal">
+      <div class="section-center-head">
+        <div class="eyebrow">Pricing</div>
+        <h2 class="section-h2">Try it free. Buy once when you're ready.</h2>
+        <p class="section-sub">No subscription. One licence, one payment, and every Continuum 1.x update included.</p>
+      </div>
+
+      <div class="price-grid">
+        <div class="price-card">
+          <p class="price-name">Continuum Free</p>
+          <p class="price-amount">$0</p>
+          <p class="price-term">Free forever</p>
+          <ul class="price-list">
+            <li>Up to 2 series of 3 books each</li>
+            <li>Editor, Story Bible &amp; continuity checks</li>
+            <li>Search, snapshots &amp; Word / EPUB / Markdown export</li>
+            <li class="is-off">No AI assistant or local AI models</li>
+          </ul>
+          <a href="#download" class="btn-secondary">Download free</a>
+        </div>
+
+        <div class="price-card is-featured">
+          <p class="price-name">Continuum Licence</p>
+          <p class="price-amount">$49.99 <small>USD, one-time</small></p>
+          <p class="price-term">Perpetual licence for Continuum 1.x · 1 device</p>
+          <ul class="price-list">
+            <li>Unlimited series and books</li>
+            <li>Optional AI writing assistant &amp; local AI models</li>
+            <li>All Continuum 1.x updates included</li>
+            <li>Keep using it forever—no renewal</li>
+          </ul>
+          <a href="https://checkout.dodopayments.com/buy/pdt_0Nt5KHNWxA5F3ln2w7CKo?quantity=1" class="btn-primary">Buy Continuum Licence</a>
+        </div>
+      </div>
+
+      <p class="price-scope"><strong>Licence scope:</strong> the Continuum Licence covers version 1.x only. Continuum 2.0 and later major versions are not included.</p>
+      <p class="price-fine">Payments, invoices and taxes are handled by our Merchant of Record, Dodo Payments Inc. All sales are final—please try Continuum Free first. See the <a href="./legal.html#terms">Terms</a> and <a href="./legal.html#refunds">Refund Policy</a>.</p>
+    </section>
+
     <!-- 4. MINIMAL FOOTER CTA -->
     <section id="download" class="closing reveal">
       <div class="closing-inner">
@@ -1146,8 +1321,13 @@
         <a href="#workspace" class="btn-primary">Download Continuum</a>
       </div>
       <footer class="footer-bar">
-        <span>Continuum · Local-first novel studio</span>
-        <span>Paper, Light &amp; Dark themes · Word, EPUB &amp; Markdown export</span>
+        <span>© 2026 VIGAM Labs · Continuum · <a href="mailto:continuum.support@vigamai.com" style="color: inherit;">continuum.support@vigamai.com</a></span>
+        <span class="footer-links">
+          <a href="./legal.html#terms">Terms</a>
+          <a href="./legal.html#privacy">Privacy</a>
+          <a href="./legal.html#refunds">Refunds</a>
+          <a href="./legal.html#merchant">Merchant Info</a>
+        </span>
       </footer>
     </section>
   </div>
