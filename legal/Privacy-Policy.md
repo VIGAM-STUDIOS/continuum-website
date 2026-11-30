@@ -1,7 +1,7 @@
 # PRIVACY POLICY
 
 **Effective Date:** November 30, 2026  
-**Last Updated:** November 30, 2026  
+**Last Updated:** December 1, 2026  
 **Product:** Continuum Desktop Application & Website  
 **Data Controller:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Authorized Merchant of Record:** Dodo Payments Inc.  

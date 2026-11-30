@@ -1,7 +1,7 @@
 # MERCHANT AND SUPPORT INFORMATION DISCLOSURE
 
 **Effective Date:** November 30, 2026  
-**Last Updated:** November 30, 2026  
+**Last Updated:** December 1, 2026  
 **Entity:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Product:** Continuum  
 **Authorized Merchant of Record:** Dodo Payments Inc.  
@@ -38,8 +38,8 @@ All pricing is published on our official website. There are no subscriptions or 
 
 | Edition | Price | Licence Type | Activations | Scope of Use |
 |---|---|---|---|---|
-| **Continuum Free** | **$0.00** | Free | Unlimited | Up to 2 series of 3 books each. Editor, Story Bible, continuity checks, search, and exports. No AI writing assistant or local AI models. |
-| **Continuum Licence** | **$49.99 USD** *(one-time)* | Perpetual, version 1.x | **1 Device** | No series or book limits. Includes the optional AI writing assistant and local AI models. All Continuum 1.x updates included. |
+| **30-Day Free Trial** | **$0.00** | Time-limited trial | 1 per person and device | Full use of Continuum for 30 days from first launch. A Continuum Licence is required to continue after the trial ends. |
+| **Continuum Licence** | **$49.99 USD** *(one-time)* | Perpetual, version 1.x | **1 Device** | Continued use after the trial. Includes the optional AI writing assistant and local AI models. All Continuum 1.x updates included. |
 
 *Version scope: the Continuum Licence covers every Continuum 1.x release. It does not include Continuum 2.0 or later major versions, which may be offered separately. Your 1.x licence never expires.*
 
@@ -69,7 +69,7 @@ All pricing is published on our official website. There are no subscriptions or 
 
 ## 6. SYSTEM REQUIREMENTS
 
-Please confirm compatibility with Continuum Free before purchasing:
+Please confirm compatibility during the 30-day free trial before purchasing:
 
 * **Windows:** Windows 10 or Windows 11 (64-bit).
 * **macOS and Linux:** Supported where an installer is published on the official download page.
@@ -88,5 +88,5 @@ Please confirm compatibility with Continuum Free before purchasing:
 | **Merchant of Record Disclosed** | Dodo Payments Inc. named on the storefront and legal documents | **Verified** |
 | **Terms of Service & EULA** | Single-device perpetual licence for Continuum 1.x | **Verified** |
 | **Privacy Policy** | GDPR, CCPA, and Indian DPDP disclosures | **Verified** |
-| **Refund & Delivery Policy** | Final-sale policy backed by a free edition for evaluation | **Verified** |
+| **Refund & Delivery Policy** | Final-sale policy backed by a 30-day free trial | **Verified** |
 | **Customer Support Response Time** | 2 to 4 business days | **Verified** |

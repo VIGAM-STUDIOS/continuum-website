@@ -1,8 +1,8 @@
 # REFUND AND CANCELLATION POLICY
 
 **Effective Date:** November 30, 2026  
-**Last Updated:** November 30, 2026  
-**Product:** Continuum Desktop Application (Free & Continuum Licence)  
+**Last Updated:** December 1, 2026  
+**Product:** Continuum Desktop Application (30-Day Free Trial & Continuum Licence)  
 **Publisher:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Authorized Merchant of Record:** Dodo Payments Inc.  
 **Official Website:** https://continuum.vigamai.com/  
@@ -13,10 +13,10 @@
 
 **ALL PURCHASES OF THE CONTINUUM LICENCE ARE FINAL AND NON-REFUNDABLE.**
 
-Because VIGAM Labs provides **Continuum Free**, which lets anyone download, install, and use the editor, Story Bible, continuity checks, search, and exports on their own computer at no cost before buying, licence sales are made on a non-returnable basis.
+Because VIGAM Labs provides a **30-day free trial**, which lets anyone download, install, and use Continuum on their own computer at no cost before buying, licence sales are made on a non-returnable basis. After the trial ends, a Continuum Licence is required to keep using the Software.
 
 By ordering a Continuum Licence through our Merchant of Record (**Dodo Payments Inc.**), you acknowledge and agree that:
-1. You have had the opportunity to evaluate Continuum Free on your own computer;
+1. You have had the opportunity to evaluate Continuum during the 30-day free trial on your own computer;
 2. The licence is a digital good delivered immediately after checkout;
 3. The licence covers **Continuum version 1.x only** (all 1.x releases and updates), and does not include Continuum 2.0 or any later major version. The release of a new major version is not grounds for a refund;
 4. You waive any discretionary right of withdrawal or return once the licence key has been generated and delivered.

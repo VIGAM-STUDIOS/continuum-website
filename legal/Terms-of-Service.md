@@ -1,7 +1,7 @@
 # TERMS OF SERVICE AND END USER LICENSE AGREEMENT (EULA)
 
 **Effective Date:** November 30, 2026  
-**Last Updated:** November 30, 2026  
+**Last Updated:** December 1, 2026  
 **Product:** Continuum Desktop Application & Website  
 **Licensor:** VIGAM Labs (Bengaluru, Karnataka, India)  
 **Authorized Merchant of Record:** Dodo Payments Inc.  
@@ -36,22 +36,25 @@ When placing an order for the Software:
 ### 3.1 Licence Tiers
 Subject to the terms and conditions of this Agreement, VIGAM Labs grants you a personal, non-exclusive, non-transferable, non-sublicensable, revocable licence to install and execute the Software under one of the following tiers:
 
-* **Continuum Free:** A royalty-free licence to use the Software with up to two (2) series of up to three (3) books each. The manuscript editor, Story Bible, continuity checks, search, and exports are included. The AI writing assistant and local AI models are not included. This tier is provided so you can evaluate the Software fully before purchase.
-* **Continuum Licence (Perpetual, Version 1.x):** Upon payment in full of the one-time licence fee through our Merchant of Record, VIGAM Labs grants you a perpetual licence to use Continuum version 1.x without series or book limits, including the optional AI writing assistant and local AI models, for personal and commercial writing.
+* **30-Day Free Trial:** A free, time-limited licence to use the Software for thirty (30) calendar days from first launch on your device, so you can evaluate it fully before purchase. When the trial period ends, you must purchase a Continuum Licence to continue using the Software. The trial is limited to one per person and device; resetting, extending, or circumventing the trial period is prohibited.
+* **Continuum Licence (Perpetual, Version 1.x):** Upon payment in full of the one-time licence fee through our Merchant of Record, VIGAM Labs grants you a perpetual licence to use Continuum version 1.x, including the optional AI writing assistant and local AI models, for personal and commercial writing.
 
-### 3.2 Version Scope: Continuum 1.x Only
+### 3.2 Your Files After the Trial
+Your manuscripts, notes, and project files are stored on your own computer and remain yours whether or not you purchase a licence. The end of the trial does not delete them.
+
+### 3.3 Version Scope: Continuum 1.x Only
 **The Continuum Licence covers Continuum version 1 only, meaning every release numbered 1.x (for example 1.0, 1.4, or 1.12).**
 * All 1.x updates, fixes, and feature releases are included at no extra cost.
 * The Continuum Licence does **not** include Continuum 2.0 or any later major version (2.x, 3.x, and so on). Any future major version may be offered as a separate purchase or upgrade, at VIGAM Labs' discretion.
 * Your licence never expires. You may keep using the last 1.x release on your activated device indefinitely, even after later major versions are released.
 
-### 3.3 Single-Device (1 Machine) Activation Limit
+### 3.4 Single-Device (1 Machine) Activation Limit
 **A single Continuum Licence key authorizes activation and execution on exactly one (1) physical computer or operating system environment at any given time.**
 * You may not activate, run, or share a single licence key across multiple computers simultaneously.
 * If you upgrade, replace, or transfer your hardware, you must deactivate or remove the licence from your previous device before activating it on the replacement machine. Contact support if you can no longer access the old device.
 * Any unauthorized multi-device deployment, concurrent network execution, or sharing of licence keys constitutes a material breach of this Agreement and may result in revocation of the associated licence key without refund.
 
-### 3.4 Licence Validation
+### 3.5 Licence Validation
 The Software checks your licence key with our Merchant of Record when it is first activated and periodically afterwards (at most about once a month). A validated licence keeps working offline between checks.
 
 ---
@@ -78,7 +81,7 @@ You agree that you will not, directly or indirectly:
 1. Decompile, disassemble, reverse engineer, decrypt, or attempt to derive the source code or proprietary algorithms of the Software, except to the extent mandatory applicable law prohibits such restriction;
 2. Modify, adapt, translate, or create derivative works of the Software or any portion thereof;
 3. Rent, lease, loan, sell, sublicense, distribute, assign, host, or commercially exploit the Software or your licence key to any third party;
-4. Circumvent, disable, bypass, or tamper with any licensing checks or validation mechanisms within the Software;
+4. Circumvent, disable, bypass, or tamper with any licensing checks, trial-period limits, or validation mechanisms within the Software;
 5. Distribute, publish, or share licence keys or activation data on public forums, repositories, or key-sharing sites;
 6. Use the Software for any unlawful, infringing, or fraudulent purpose under applicable law.
 
@@ -103,7 +106,7 @@ All purchase fees are exclusive of applicable indirect taxes (such as VAT, GST, 
 
 ### 7.3 No-Refund Policy
 **ALL SALES OF CONTINUUM LICENCES ARE FINAL AND NON-REFUNDABLE.**
-Because VIGAM Labs provides **Continuum Free**, which lets prospective users test the editor, continuity checks, Story Bible, exports, and compatibility with their computer before purchase, no refunds, returns, or charge reversals will be granted once a licence key has been generated and delivered, except as described in our Refund and Cancellation Policy.
+Because VIGAM Labs provides a **30-day free trial**, which lets prospective users test the editor, continuity checks, Story Bible, exports, and compatibility with their computer before purchase, no refunds, returns, or charge reversals will be granted once a licence key has been generated and delivered, except as described in our Refund and Cancellation Policy.
 
 ### 7.4 Non-Waivable Statutory Consumer Rights
 If you are a consumer in a jurisdiction whose consumer protection laws grant a right of withdrawal or a defect remedy that cannot be waived by contract (such as certain laws in the European Union or United Kingdom), those provisions apply to the minimum extent required by law. For digital content delivered immediately with your prior express consent and acknowledgement that you lose your right of withdrawal, your right of cancellation ends when the licence key is issued.
