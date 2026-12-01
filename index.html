@@ -934,6 +934,130 @@
     }
 
     .footer-links a { text-decoration: none; }
+
+    /* ------------------------------------------------------------
+       UNIFIED DOWNLOAD & LICENSE ACTIVATION
+       ------------------------------------------------------------ */
+    .closing {
+      padding: 80px 0 24px;
+      margin-top: 56px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .closing-inner {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .closing-sub {
+      font-size: 16px;
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+
+    .download-card {
+      margin-top: 24px;
+      padding: 26px 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 16px 40px rgba(24, 24, 27, 0.05);
+    }
+
+    .download-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--resolved-soft);
+      color: var(--resolved);
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .download-badge[hidden] {
+      display: none;
+    }
+
+    .download-actions {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .download-actions .btn-primary,
+    .download-actions .btn-secondary {
+      min-width: 220px;
+      gap: 9px;
+      padding: 13px 26px;
+      background: var(--surface);
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+    }
+
+    .download-actions .btn-primary {
+      background: var(--ink);
+    }
+
+    .download-actions .btn-secondary:hover {
+      transform: translateY(-1px);
+      border-color: #C7C0B3;
+      background: var(--surface-warm);
+    }
+
+    .download-actions svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    .download-license-note {
+      margin: 18px 0 0;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .download-kbd {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink);
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 7px;
+      vertical-align: baseline;
+    }
+
+    .download-status {
+      margin: 10px 0 0;
+      font-size: 12.5px;
+      color: var(--amber);
+    }
+
+    .download-status[hidden] {
+      display: none;
+    }
+
+    @media (max-width: 540px) {
+      .download-card {
+        padding: 22px 18px;
+      }
+      .download-actions {
+        flex-direction: column;
+      }
+      .download-actions .btn-primary,
+      .download-actions .btn-secondary {
+        width: 100%;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1262,7 +1386,7 @@
             <li>Search, snapshots &amp; Word / EPUB / Markdown export</li>
             <li class="is-off">Then read-only: you can still read &amp; export</li>
           </ul>
-          <a href="https://github.com/VIGAM-STUDIOS/continuum-website/releases/latest" class="btn-secondary">Start free trial</a>
+          <a href="#download" class="btn-secondary">Start free trial</a>
         </div>
 
         <div class="price-card is-featured">
@@ -1281,6 +1405,44 @@
 
       <p class="price-scope"><strong>Licence scope:</strong> the Continuum Licence covers version 1.x only. Continuum 2.0 and later major versions are not included.</p>
       <p class="price-fine">Payments, invoices and taxes are handled by our Merchant of Record, Dodo Payments Inc. All sales are final—please use the 30-day free trial first. See the <a href="./legal.html#terms">Terms</a> and <a href="./legal.html#refunds">Refund Policy</a>.</p>
+    </section>
+
+    <!-- UNIFIED DOWNLOAD & LICENSE ACTIVATION -->
+    <section id="download" class="closing reveal">
+      <div class="closing-inner">
+        <img src="./docs/media/brand/Primary identity.svg" alt="Continuum — Keep the story flowing." style="width: min(520px, 92vw); height: auto; margin: -12px auto -32px;">
+        <p class="closing-sub">Download Continuum for Windows or macOS—start your 30-day free trial offline, or activate your licence anytime.</p>
+
+        <div class="download-card">
+          <div class="download-badge" id="dodoSuccessBadge" hidden>
+            <span class="note-dot is-resolved" aria-hidden="true"></span>
+            <span>Thank you for your purchase — download Continuum below</span>
+          </div>
+
+          <div class="download-actions">
+            <a href="#download" class="btn-primary" id="downloadWindows" data-platform="windows">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M1 2.75 7.25 1.9v5.6H1V2.75Zm7.1-.97L15 .8v6.7H8.1V1.78ZM1 8.4h6.25v5.65L1 13.2V8.4Zm7.1 0H15v6.8l-6.9-.98V8.4Z"/>
+              </svg>
+              <span>Download for Windows</span>
+            </a>
+            <a href="#download" class="btn-secondary" id="downloadMac" data-platform="mac">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M11.67 8.44c-.02-1.85 1.51-2.74 1.58-2.78-.86-1.26-2.2-1.43-2.68-1.45-1.13-.12-2.22.67-2.8.67-.58 0-1.47-.66-2.42-.64-1.24.02-2.39.72-3.03 1.83-1.3 2.25-.33 5.58.93 7.4.62.9 1.35 1.9 2.31 1.87.93-.04 1.28-.6 2.41-.6 1.12 0 1.44.6 2.42.58.99-.02 1.62-.9 2.23-1.8.71-1.03 1-2.03 1.01-2.08-.02-.01-1.94-.75-1.96-3Zm-1.84-5.4c.51-.62.86-1.48.76-2.34-.74.03-1.64.49-2.17 1.11-.47.55-.89 1.43-.78 2.27.83.06 1.68-.42 2.19-1.04Z"/>
+              </svg>
+              <span>Download for Mac</span>
+            </a>
+          </div>
+
+          <p class="download-status" id="downloadStatus" role="status" hidden></p>
+
+          <p class="download-license-note">
+            If you bought the license, download the app, go to
+            <span class="download-kbd">Settings &rarr; License</span>
+            and paste the key.
+          </p>
+        </div>
+      </div>
     </section>
 
     <!-- FOOTER -->
@@ -1534,6 +1696,64 @@
       document.querySelectorAll('.split-media video').forEach((v) => {
         v.play().catch(() => {});
       });
+
+      /* Unified Download Section (OS highlight, installer URLs, & Dodo redirect handling) */
+      const DOWNLOAD_URLS = {
+        windows: '', // TODO: Paste your Windows installer URL (.exe / .msi)
+        mac: ''      // TODO: Paste your macOS installer URL (.dmg)
+      };
+
+      const winBtn = document.getElementById('downloadWindows');
+      const macBtn = document.getElementById('downloadMac');
+      const statusEl = document.getElementById('downloadStatus');
+      const dodoBadge = document.getElementById('dodoSuccessBadge');
+      const downloadSection = document.getElementById('download');
+
+      const ua = navigator.userAgent || '';
+      const platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+      const isMac = /mac/i.test(platform) || (/macintosh|mac os x/i.test(ua) && !/iphone|ipad|ipod/i.test(ua));
+
+      if (winBtn && macBtn) {
+        if (isMac) {
+          macBtn.className = 'btn-primary';
+          winBtn.className = 'btn-secondary';
+        } else {
+          winBtn.className = 'btn-primary';
+          macBtn.className = 'btn-secondary';
+        }
+
+        [
+          { el: winBtn, key: 'windows', label: 'Windows' },
+          { el: macBtn, key: 'mac', label: 'Mac' }
+        ].forEach(({ el, key, label }) => {
+          const url = (DOWNLOAD_URLS[key] || '').trim();
+          if (url) {
+            el.href = url;
+            el.setAttribute('download', '');
+          } else {
+            el.addEventListener('click', (e) => {
+              e.preventDefault();
+              if (statusEl) {
+                statusEl.textContent = `${label} installer link is not configured yet.`;
+                statusEl.hidden = false;
+              }
+            });
+          }
+        });
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const isDodoRedirect =
+        params.has('payment_id') ||
+        params.get('status') === 'succeeded' ||
+        params.get('checkout') === 'success';
+
+      if (isDodoRedirect) {
+        if (dodoBadge) dodoBadge.hidden = false;
+        if (downloadSection && !window.location.hash) {
+          downloadSection.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
     })();
   </script>
 </body>
