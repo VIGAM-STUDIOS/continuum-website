@@ -1426,13 +1426,13 @@
           </div>
 
           <div class="download-actions">
-            <a href="#download" class="btn-primary" id="downloadWindows" data-platform="windows">
+            <a href="https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.0/Continuum-Windows-x64-setup.exe" class="btn-primary" id="downloadWindows" data-platform="windows" download>
               <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M1 2.75 7.25 1.9v5.6H1V2.75Zm7.1-.97L15 .8v6.7H8.1V1.78ZM1 8.4h6.25v5.65L1 13.2V8.4Zm7.1 0H15v6.8l-6.9-.98V8.4Z"/>
               </svg>
               <span>Download for Windows</span>
             </a>
-            <a href="#download" class="btn-secondary" id="downloadMac" data-platform="mac">
+            <a href="https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.0/Continuum-macOS-arm64.dmg" class="btn-secondary" id="downloadMac" data-platform="mac" download>
               <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M11.67 8.44c-.02-1.85 1.51-2.74 1.58-2.78-.86-1.26-2.2-1.43-2.68-1.45-1.13-.12-2.22.67-2.8.67-.58 0-1.47-.66-2.42-.64-1.24.02-2.39.72-3.03 1.83-1.3 2.25-.33 5.58.93 7.4.62.9 1.35 1.9 2.31 1.87.93-.04 1.28-.6 2.41-.6 1.12 0 1.44.6 2.42.58.99-.02 1.62-.9 2.23-1.8.71-1.03 1-2.03 1.01-2.08-.02-.01-1.94-.75-1.96-3Zm-1.84-5.4c.51-.62.86-1.48.76-2.34-.74.03-1.64.49-2.17 1.11-.47.55-.89 1.43-.78 2.27.83.06 1.68-.42 2.19-1.04Z"/>
               </svg>
@@ -1707,8 +1707,8 @@
 
       /* Unified Download Section (OS highlight, installer URLs, & Dodo redirect handling) */
       const DOWNLOAD_URLS = {
-        windows: '', // TODO: Paste your Windows installer URL (.exe / .msi)
-        mac: ''      // TODO: Paste your macOS installer URL (.dmg)
+        windows: 'https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.0/Continuum-Windows-x64-setup.exe',
+        mac: 'https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.0/Continuum-macOS-arm64.dmg'
       };
 
       const winBtn = document.getElementById('downloadWindows');
