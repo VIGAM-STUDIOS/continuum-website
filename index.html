@@ -1426,7 +1426,7 @@
           </div>
 
           <div class="download-actions">
-            <a href="https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.0/Continuum-Windows-x64-setup.exe" class="btn-primary" id="downloadWindows" data-platform="windows" download>
+            <a href="https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.1/Continuum-Windows-x64-setup.exe" class="btn-primary" id="downloadWindows" data-platform="windows" download>
               <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M1 2.75 7.25 1.9v5.6H1V2.75Zm7.1-.97L15 .8v6.7H8.1V1.78ZM1 8.4h6.25v5.65L1 13.2V8.4Zm7.1 0H15v6.8l-6.9-.98V8.4Z"/>
               </svg>
@@ -1706,10 +1706,26 @@
       });
 
       /* Unified Download Section (OS highlight, installer URLs, & Dodo redirect handling) */
+      const GITHUB_RELEASES_API = 'https://api.github.com/repos/VIGAM-STUDIOS/continuum-website/releases?per_page=10';
       const DOWNLOAD_URLS = {
-        windows: 'https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.0/Continuum-Windows-x64-setup.exe',
+        windows: 'https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.1/Continuum-Windows-x64-setup.exe',
         mac: 'https://github.com/VIGAM-STUDIOS/continuum-website/releases/download/v1.0.0/Continuum-macOS-arm64.dmg'
       };
+      const PLATFORM_ASSETS = [
+        { key: 'windows', label: 'Windows', exactName: 'Continuum-Windows-x64-setup.exe', fallbackExt: '.exe' },
+        { key: 'mac', label: 'Mac', exactName: 'Continuum-macOS-arm64.dmg', fallbackExt: '.dmg' }
+      ];
+
+      function findLatestAssetUrl(releases, exactName, fallbackExt) {
+        for (const release of releases) {
+          if (!release || release.draft || release.prerelease || !Array.isArray(release.assets)) continue;
+          const exact = release.assets.find((a) => a && a.name === exactName && a.browser_download_url);
+          if (exact) return exact.browser_download_url;
+          const byExt = release.assets.find((a) => a && typeof a.name === 'string' && a.name.toLowerCase().endsWith(fallbackExt) && a.browser_download_url);
+          if (byExt) return byExt.browser_download_url;
+        }
+        return '';
+      }
 
       const winBtn = document.getElementById('downloadWindows');
       const macBtn = document.getElementById('downloadMac');
@@ -1730,10 +1746,9 @@
           macBtn.className = 'btn-secondary';
         }
 
-        [
-          { el: winBtn, key: 'windows', label: 'Windows' },
-          { el: macBtn, key: 'mac', label: 'Mac' }
-        ].forEach(({ el, key, label }) => {
+        const btnByKey = { windows: winBtn, mac: macBtn };
+        PLATFORM_ASSETS.forEach(({ key, label }) => {
+          const el = btnByKey[key];
           const url = (DOWNLOAD_URLS[key] || '').trim();
           if (url) {
             el.href = url;
@@ -1748,6 +1763,19 @@
             });
           }
         });
+
+        fetch(GITHUB_RELEASES_API, { headers: { Accept: 'application/vnd.github+json' } })
+          .then((res) => (res.ok ? res.json() : null))
+          .then((releases) => {
+            if (!Array.isArray(releases)) return;
+            PLATFORM_ASSETS.forEach(({ key, exactName, fallbackExt }) => {
+              const latestUrl = findLatestAssetUrl(releases, exactName, fallbackExt);
+              if (latestUrl && btnByKey[key]) {
+                btnByKey[key].href = latestUrl;
+              }
+            });
+          })
+          .catch(() => {});
       }
 
       const params = new URLSearchParams(window.location.search);
